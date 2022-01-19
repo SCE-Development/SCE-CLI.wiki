@@ -1,4 +1,4 @@
-# How to Run MongoDB
+# MongoDB
 
 Ensure you have Docker Desktop installed and running (Windows/Mac) or have Docker installed and the daemon running (Linux), MongoDB can be run with:
 
