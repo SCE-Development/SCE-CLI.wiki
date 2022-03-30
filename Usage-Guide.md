@@ -36,7 +36,7 @@ optional arguments:
                         SCE Service name
   --dbpath DBPATH       Specify a path for the volume used by MongoDB.
 ```
-run the project. For `--dbpath`, see [Mongo DB](##MongoDB)
+run the project. For `--dbpath`, see [Mongo DB](#mongodb)
 
 ### Presubmit Checks
 ```
