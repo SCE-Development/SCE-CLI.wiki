@@ -1,6 +1,6 @@
 # Welcome to the SCE-CLI wiki!
 [![discord](https://img.shields.io/discord/622584011629527053)](https://discord.gg/HxsbmFq)
-[![issues](https://img.shields.io/github/issues/SCE-Development/Core-v4)](https://github.com/SCE-Development/Core-v4/issues)
+[![issues](https://img.shields.io/github/issues/SCE-Development/SCE-CLI)](https://github.com/SCE-Development/SCE-CLI/issues)
 
 ## Contents
 ### [How does this tool work?](https://github.com/SCE-Development/SCE-CLI/wiki/How-does-this-tool-work%3F)
